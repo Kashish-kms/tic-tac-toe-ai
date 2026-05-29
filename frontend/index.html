@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe AI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Tic Tac Toe AI</h1>
+        <p class="subtitle">You are <span class="mark-x">X</span> — AI is <span class="mark-o">O</span></p>
+      </header>
+
+      <div class="controls">
+        <label class="difficulty-label" for="difficulty">Difficulty</label>
+        <select id="difficulty" class="difficulty-select" aria-label="Difficulty level">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard" selected>Hard</option>
+        </select>
+
+        <button type="button" id="darkModeToggle" class="btn btn-secondary" aria-label="Toggle dark mode">
+          Dark mode
+        </button>
+
+        <button type="button" id="resetBtn" class="btn btn-primary">Reset game</button>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite">Your turn</p>
+
+      <div id="board" class="board" role="grid" aria-label="Tic tac toe board"></div>
+
+      <section class="scoreboard" aria-label="Scoreboard">
+        <h2 class="scoreboard-title">Scoreboard</h2>
+        <div class="scoreboard-grid">
+          <div class="score-item score-wins">
+            <span class="score-label">Wins</span>
+            <span id="wins" class="score-value">0</span>
+          </div>
+          <div class="score-item score-losses">
+            <span class="score-label">Losses</span>
+            <span id="losses" class="score-value">0</span>
+          </div>
+          <div class="score-item score-draws">
+            <span class="score-label">Draws</span>
+            <span id="draws" class="score-value">0</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
